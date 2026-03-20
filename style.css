@@ -1,0 +1,13 @@
+body{
+    background-color: pink;
+}
+
+h1{
+    color: aqua;
+}
+#object{
+    background-color: blue;
+    color: red;
+    height: 20px;
+    font-size: 30px;
+}
